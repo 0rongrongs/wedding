@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "revision": "mycv2rqv",
+  "form": {
+    "design": "popup",
+    "theme": "b",
+    "accent": "",
+    "useCurtain": true,
+    "groom": {
+      "name": "방찬영",
+      "nameEn": "C. Young",
+      "father": "방석재",
+      "mother": "김미숙",
+      "fatherDeceased": false,
+      "motherDeceased": false,
+      "family": "parents",
+      "host": "",
+      "child": "장남"
+    },
+    "bride": {
+      "name": "조서영",
+      "nameEn": "S. Young",
+      "father": "조서영",
+      "mother": "김유미",
+      "fatherDeceased": false,
+      "motherDeceased": false,
+      "family": "parents",
+      "host": "",
+      "child": "장녀"
+    },
+    "deceasedMark": "hanja",
+    "date": "2027-02-27",
+    "time": "11:00",
+    "venue": " 일시: 2027년 2월 27일 (토)",
+    "hall": "",
+    "address": "소중한 분들을 모두 모시지 못해 아쉽고 죄송한 마음을 전합니다. ",
+    "tel": "예식은 양가 가족만 모시고 조용히 치르게 되었습니다.",
+    "mapKakao": "",
+    "mapNaver": "",
+    "greetingTitle": "결혼 인사 올립니다.",
+    "greeting": "가장 좋아하는 사람과\n가장 오래 살기로 했습니다.\n\n기쁜 날, 귀한 분들을 일일이 찾아뵙고 인사드려야 도리이나\n양가 가족 및 친지분들만 모시고 작은 결혼식을 올리게 되었습니다.\n\n너그러이 양해 부탁드리며,\n보내주시는 따뜻한 마음 잊지 않고 예쁘게 잘 살겠습니다.",
+    "storyTitle": "",
+    "story": "",
+    "accounts": {
+      "groom": [],
+      "bride": []
+    },
+    "metaTitle": "",
+    "metaDesc": ""
+  }
+}
