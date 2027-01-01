@@ -230,8 +230,8 @@ const W = (() => {
   }
 
   /**
-   * 방금 시작한 CSS 움직임을 화면이 그려질 때마다 직접 한 칸씩 넘긴다.
-   * speed는 빠르기(1.4 = 1.4배). 아이폰 사파리에 맡겨 두면 재생 중에 손으로 스크롤할 때 끝난 모습으로 건너뛴다.
+- 방금 시작한 CSS 움직임을 화면이 그려질 때마다 직접 한 칸씩 넘긴다.
+- speed는 빠르기(1.4 = 1.4배). 아이폰 사파리에 맡겨 두면 재생 중에 손으로 스크롤할 때 끝난 모습으로 건너뛴다.
    */
   function drive(node, speed = 1) {
     if (!node.getAnimations) return;
@@ -272,7 +272,11 @@ const W = (() => {
       place: images.location, tel: wedding.tel, accounts: accounts.groom.length || accounts.bride.length,
     };
     $$('[data-if]').forEach((n) => { if (!has[n.dataset.if]) n.remove(); });
-    $$('[data-t]').forEach((n) => { if (text[n.dataset.t]) n.textContent = text[n.dataset.t]; else n.remove(); });
+    $$('[data-t]').forEach((n) => {
+      const val = text[n.dataset.t];
+      if (val) n.textContent = String(val).replace(/\\n/g, '\n');
+      else n.remove();
+    });
     $$('[data-story-photos]').forEach((n) => (images.story.length ? n.append(...images.story.map((_, i) => photo(i, '', images.story))) : n.remove()));
     $$('[data-place-photo]').forEach((n) => (images.location ? n.append(placePhoto()) : n.remove()));
     $$('[data-hero]').forEach((n) => { n.src = images.hero; });
@@ -307,8 +311,8 @@ const W = (() => {
     return { ctx, w, h };
   }
   /**
-   * 화면에 붙인 캔버스에서 끝까지 흩날린다(낙엽, 눈). make()가 하나의 성질을 정한다:
-   * img, size, speed(초당 px), drift(옆으로), sway(흔들림 폭), turn(도는 빠르기), flip(뒤집히는 빠르기, 0이면 안 뒤집힘), depth(스크롤을 따라가는 정도), alpha
+- 화면에 붙인 캔버스에서 끝까지 흩날린다(낙엽, 눈). make()가 하나의 성질을 정한다:
+- img, size, speed(초당 px), drift(옆으로), sway(흔들림 폭), turn(도는 빠르기), flip(뒤집히는 빠르기, 0이면 안 뒤집힘), depth(스크롤을 따라가는 정도), alpha
    */
   function fall(canvas, count, make) {
     if (calm) return;
