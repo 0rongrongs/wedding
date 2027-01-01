@@ -32,7 +32,7 @@ h2 { font-size: 25px; line-height: 1.5; letter-spacing: .06em; }
 section:not(.open) { position: relative; padding: 92px 30px; }
 /* 색이 바뀌는 자리는 카드 윗선과 같은 곡선 */
 .photos::before, .gift::before, .letter::before { content: ''; position: absolute; inset: -47px 0 auto; height: 48px; background: var(--c); -webkit-mask: url(assets/card-edge.svg) center / 100% 100% no-repeat; mask: url(assets/card-edge.svg) center / 100% 100% no-repeat; }
-.letter { --c: var(--paper); background: var(--c); } .letter > p { margin: 28px 0 40px; line-height: 2.1; } .parents { line-height: 2.1; } .parents b { font-weight: 400; }
+.letter { --c: var(--paper); background: var(--c); } .letter > p { margin: 28px 0 40px; line-height: 2.1; white-space: pre-line; } .parents { line-height: 2.1; } .parents b { font-weight: 400; }
 .story { background: var(--paper); padding-top: 30px !important; padding-bottom: 130px !important; } .duo { display: grid; gap: 14px; margin: 34px 0; } .duo button { width: 78%; } .duo button:nth-child(even) { justify-self: end; } .duo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; } .duo button:first-child img { border-radius: 999px 999px 0 0; aspect-ratio: 1; }
 .photos { --c: var(--tint); background: var(--c); }
 .pile { position: relative; height: 430px; margin: 34px 0 58px; touch-action: pan-y; }
@@ -45,6 +45,7 @@ section:not(.open) { position: relative; padding: 92px 30px; }
 .clock { margin: 22px 0; letter-spacing: .06em; }
 .btn { display: inline-grid; place-items: center; min-height: 48px; padding: 0 20px; border: 1px solid var(--line); border-radius: 99px; background: var(--card); color: var(--ink); font-size: 15px; text-decoration: none; } .btn:active { background: var(--tint); }
 .where { background: var(--paper); padding-bottom: 130px !important; } .venue { margin-top: 22px; } .venue strong { font-size: 20px; margin-right: 6px; }
+.where p, .venue, .pre-line { white-space: pre-line; }
 .map { margin-top: 26px; } .map img { width: 100%; } .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 22px; } .row .btn { padding: 0 16px; }
 .gift { --c: var(--tint); background: var(--c); } .gift h2 { margin-bottom: 26px; }
 .env { margin-top: 12px; border-radius: 16px; background: var(--card); text-align: left; } .env summary { display: flex; justify-content: space-between; align-items: center; min-height: 62px; padding: 0 22px; } .env summary::after { content: ''; width: 9px; height: 9px; border: solid var(--key); border-width: 0 1px 1px 0; rotate: 45deg; translate: 0 -3px; transition: rotate .3s; } .env[open] summary::after { rotate: 225deg; translate: 0 2px; } .env > div { padding: 0 22px 14px; }
