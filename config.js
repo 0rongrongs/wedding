@@ -28,9 +28,9 @@ const CONFIG = {
   "wedding": {
     "date": "2027-02-27",
     "time": "11:00",
-    "venue": " 일시: 2027년 2월 27일 (토)",
+    "venue": "일시: 2027년 2월 27일 (토)",
     "hall": "",
-    "address": "소중한 분들을 모두 모시지 못해\n 아쉽고 죄송한 마음을 전합니다. ",
+    "address": "소중한 분들을 모두 모시지 못해\n아쉽고 죄송한 마음을 전합니다.",
     "tel": "예식은 양가 가족만 모시고 조용히 치르게 되었습니다.",
     "mapLinks": {
       "kakao": "https://map.kakao.com/link/search/%EC%86%8C%EC%A4%91%ED%95%9C%20%EB%B6%84%EB%93%A4%EC%9D%84%20%EB%AA%A8%EB%91%90%20%EB%AA%A8%EC%8B%9C%EC%A7%80%20%EB%AA%BB%ED%95%B4%20%EC%95%84%EC%89%BD%EA%B3%A0%20%EC%A3%84%EC%86%A1%ED%95%9C%20%EB%A7%88%EC%9D%8C%EC%9D%84%20%EC%A0%84%ED%95%A9%EB%8B%88%EB%8B%A4.%20",
