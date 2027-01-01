@@ -16,8 +16,8 @@
   <link rel="icon" href="assets/icon.png?v=mycv2rqv" type="image/png">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Noto+Serif+KR:wght@300;400&family=Monsieur+La+Doulaise&display=swap">
-  <link rel="stylesheet" href="core.css?v=mycv2rqv">
-  <link rel="stylesheet" href="style.css?v=mycv2rqv">
+  <link rel="stylesheet" href="core.css?v=mycv2rqv_fix1">
+  <link rel="stylesheet" href="style.css?v=mycv2rqv_fix1">
 </head>
 <body>
   <main>
@@ -49,14 +49,14 @@
 
     <section class="letter" data-in>
       <h2 data-t="greetingTitle"></h2>
-      <p data-t="greeting"></p>
+      <p data-t="greeting" style="white-space: pre-line;"></p>
       <div class="parents" data-parents></div>
     </section>
 
     <section class="story" data-if="story" data-in>
       <h2 data-t="storyTitle"></h2>
       <div class="duo" data-story-photos></div>
-      <p data-t="story"></p>
+      <p data-t="story" style="white-space: pre-line;"></p>
     </section>
 
     <section class="photos" data-if="gallery">
@@ -75,8 +75,8 @@
     <section class="where" data-in>
       <h2>일시: 2027년 2월 27일 (토)</h2>
       <p class="venue"><strong data-t="venue"></strong> <span data-t="hall"></span></p>
-      <p data-t="address"></p>
-      <p data-t="tel"></p>
+      <p data-t="address" style="white-space: pre-line;"></p>
+      <p data-t="tel" style="white-space: pre-line;"></p>
       <div class="map" data-place-photo></div>
       <div class="row"><a class="btn" data-map="kakao">카카오맵</a><a class="btn" data-map="naver">네이버지도</a><button class="btn" type="button" data-copy-address>주소 복사</button></div>
     </section>
@@ -88,8 +88,8 @@
     </section>
     <footer><div class="arch"><img data-hero alt=""><i class="sticker"></i></div><p>축복해 주셔서 감사합니다</p><p class="en" data-t="namesEn"></p></footer>
   </main>
-  <script src="config.js?v=mycv2rqv"></script>
-  <script src="core.js?v=mycv2rqv"></script>
-  <script src="app.js?v=mycv2rqv"></script>
+  <script src="config.js?v=mycv2rqv_fix1"></script>
+  <script src="core.js?v=mycv2rqv_fix1"></script>
+  <script src="app.js?v=mycv2rqv_fix1"></script>
 </body>
 </html>
