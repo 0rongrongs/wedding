@@ -51,7 +51,7 @@ const CONFIG = {
   },
   "meta": {
     "title": "방찬영 ♥ 조서영 결혼합니다",
-    "description": "2027년 2월 27일 토요일 오전 11시,  일시: 2027년 2월 27일 (토)"
+    "description": "2027년 2월 27일 토요일 오전 11시, "
   },
   "images": {
     "hero": "images/hero/1.jpg?v=mycv2rqv",
