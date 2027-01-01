@@ -16,7 +16,7 @@ const CONFIG = {
   "bride": {
     "name": "조서영",
     "nameEn": "S. Young",
-    "father": "조서영",
+    "father": "조병황",
     "mother": "김유미",
     "fatherDeceased": false,
     "motherDeceased": false,
